@@ -31,6 +31,7 @@ class NexappDemoTask(models.Model):
         default="draft",
         tracking=True,
     )
+    deadline = fields.Date(string="Scadenza", tracking=True)
     active = fields.Boolean(default=True)
 
     @api.depends("code", "name")
